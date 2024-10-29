@@ -15,7 +15,7 @@ Thread 0 (crashed)
 ```expression
 (\([ \t]*assign[ \t]*,|[ \t]*assign[ \t]*,|[ \t]*assign[ \t]*\))[a-zA-z0-9 ,\)]*\*
 ```
-```
+``` Objective-C
 // 解决前
 @property (assign) NSObject *object;
 // 解决后
