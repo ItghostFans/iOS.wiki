@@ -1,5 +1,20 @@
 # Arabic的本地化流程
 
+## 重要的概念
+
+* 1、RTL的场景里面，UIView的Bounds并不会反转，左上角仍然是(0, 0)。
+* 2、一些需要使用setFrame:的场景，要自己处理好反转逻辑。
+
+|UIKit                      |Auto Flip        |
+|---------------------------|-----------------|
+|UIProgressView             |Yes              |
+|UISlider                   |Yes              |
+|UICollectionView           |Yes/No           |
+|UITextField                |Yes/No           |
+|UITextView                 |Yes/No           |
+
+## 工作流
+
 * 1、添加Arabic的语言支持。
   
   只有在工程添加了Arabic的语言，表明本App需要支持阿拉伯地区。在系统设置了Arabic语言，App的View才会自动进行阿拉伯本地化镜像处理。
