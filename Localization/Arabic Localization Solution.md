@@ -6,7 +6,7 @@
 
 * 2、图片镜像反转。
   
-  像返回按钮，左/右箭头等有方向性的，要根据特定场景进行返回。
+  像返回按钮，左/右箭头等有方向性的，要根据特定场景进行反转。
   ```Objective-C
   UIImage *image = [UIImage imageNamed:@"chevron.backward"];
   if ([UIView userInterfaceLayoutDirectionForSemanticContentAttribute:UIView.appearance.semanticContentAttribute] == UIUserInterfaceLayoutDirectionRightToLeft) {
